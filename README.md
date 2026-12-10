@@ -20,9 +20,9 @@ The reconstructed images are evaluated against the original image using PSNR and
 
 Run the complete project in Google Colab:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]([YOUR_COLAB_NOTEBOOK_LINK](https://colab.research.google.com/drive/1cBXGWV6AIAU_Qc7nFScIenNggSqP0N0G?usp=sharing))
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1cBXGWV6AIAU_Qc7nFScIenNggSqP0N0G?usp=sharing)
 
-**Colab Notebook:** [Click here to open the notebook](YOUR_COLAB_NOTEBOOK_LINK)
+**[Click here to open the Google Colab notebook](https://colab.research.google.com/drive/1cBXGWV6AIAU_Qc7nFScIenNggSqP0N0G?usp=sharing)**
 
 ## 🛠️ Technologies Used
 
@@ -88,8 +88,6 @@ The following table shows the experimental results.
 
 ## 🖼️ Visual Results
 
-Add your generated images to an `images` folder in the repository.
-
 ### Original and Reconstructed Images
 
 ![Image Reconstruction Results](images/reconstruction_results.png)
@@ -97,8 +95,6 @@ Add your generated images to an `images` folder in the repository.
 ### Error Maps
 
 ![Error Maps](images/error_maps.png)
-
-> Replace the image filenames above with the actual filenames you upload to your repository.
 
 ## 📈 Discussion
 
@@ -133,8 +129,4 @@ This project demonstrates image downscaling and reconstruction using traditional
 
 Bicubic interpolation achieved the highest PSNR, whereas Nearest Neighbor achieved the highest SSIM in the experiment. The results highlight how reconstruction performance depends on image characteristics, scaling factors, and the algorithms used.
 
-## 👨‍💻 Author
-
-**[Your Name]**
-
-[GitHub Profile](YOUR_GITHUB_PROFILE_LINK)
+## 👨‍💻
